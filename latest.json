@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-11-29T09:25:11.324272",
+    "last_updated": "2026-11-29T18:01:20.924509",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.95"
@@ -98,9 +98,9 @@
       },
       "rhr": {
         "status": "green",
-        "value": 51,
-        "baseline_7d": 49.3,
-        "delta_bpm": 1.7
+        "value": 49,
+        "baseline_7d": 49,
+        "delta_bpm": 0
       },
       "sleep": {
         "status": "green",
@@ -113,7 +113,7 @@
       },
       "ri": {
         "status": "green",
-        "value": 0.93
+        "value": 0.97
       },
       "tsb": {
         "status": "green",
@@ -203,7 +203,7 @@
     },
     "current_metrics": {
       "weight_kg": 79.4,
-      "resting_hr": 51,
+      "resting_hr": 49,
       "hrv": 69.0,
       "sleep_quality": 2,
       "sleep_hours": 9.38,
@@ -225,7 +225,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 11,
+      "steps": 8819,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -237,13 +237,13 @@
     }
   },
   "derived_metrics": {
-    "recovery_index": 0.93,
+    "recovery_index": 0.97,
     "hrv_baseline_7d": 71.5,
-    "rhr_baseline_7d": 49.3,
+    "rhr_baseline_7d": 49,
     "hrv_baseline_28d": 65.5,
-    "rhr_baseline_28d": 50.8,
+    "rhr_baseline_28d": 50.7,
     "latest_hrv": 69.0,
-    "latest_rhr": 51,
+    "latest_rhr": 49,
     "acwr": 0.0,
     "acwr_interpretation": "undertraining",
     "monotony": null,
@@ -541,7 +541,7 @@
           "planned_tss_delta": 1.36,
           "hard_sessions_planned": 0,
           "race_proximity": 13,
-          "next_week_load": 1.87,
+          "next_week_load": 1.81,
           "plan_coverage_current_week": 0.2,
           "plan_coverage_next_week": 1.4
         },
@@ -578,7 +578,7 @@
     "p_max": 1153,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-11-29T09:25:11.323407",
+    "calculation_timestamp": "2026-11-29T18:01:20.923561",
     "data_quality": {
       "hrv_data_points": 6,
       "rhr_data_points": 7,
@@ -1515,7 +1515,7 @@
     {
       "date": "2026-11-29",
       "weight_kg": null,
-      "resting_hr": 51,
+      "resting_hr": 49,
       "hrv_rmssd": 69.0,
       "hrv_sdnn": null,
       "sleep_hours": 9.38,
@@ -1541,7 +1541,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 11,
+      "steps": 8819,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -1579,7 +1579,7 @@
       "workout_summary": null,
       "has_terrain": false,
       "start_time": "18:00",
-      "description": "- 6km 72-82% LTHR\n\nRe-entry week: one run in the last eleven days before Saturday, so the calves and Achilles set the pace of the ramp this week, not the table. Very easy, heart rate is the limit, stop at the planned distance\nAchilles or calf stiffness that has not eased after the first ten minutes: stop and tell the coach\nBased on RUN-EASY."
+      "description": "- 6km 72-82% LTHR\n\nRe-entry week: nothing logged from the nineteenth until Sunday's easy ten, so the calves and Achilles set the pace of the ramp this week, not the table. If something kept you off running in the gap, illness or a niggle, say so in the check-in before this run. Very easy, heart rate is the limit, stop at the planned distance\nAchilles or calf stiffness that has not eased after the first ten minutes: stop and tell the coach\nBased on RUN-EASY."
     },
     {
       "id": 161541977,
@@ -1587,13 +1587,13 @@
       "name": "Run home 12km - HR 137-150",
       "type": "WORKOUT",
       "sport_type": "Run",
-      "planned_tss": 47,
+      "planned_tss": 46,
       "duration_hours": 1.15,
       "duration_formatted": "1h8m43s",
       "workout_summary": null,
       "has_terrain": false,
       "start_time": "16:30",
-      "description": "- 12km 72-82% LTHR\n\nTake the bus most of the way and run the last twelve home, or the same distance from home if you are not in. Start around six minutes per km, heart rate is the limit, stop at the planned distance. Headlamp, reflective gear, traction shoes if it is icy\nCalf or Achilles stiffness that has not eased after the first ten minutes: stop and tell the coach. Water along the way\nBased on RUN-EASY."
+      "description": "- 12km 72-82% LTHR\n\nTake the bus most of the way and run the last twelve home, or the same distance from home if you are not in. Start around six minutes per km, heart rate is the limit, stop at the planned distance. Headlamp, reflective gear, traction shoes if it is icy\nIf Sunday's ten did not happen, stop at ten here: two short runs before a longer one\nCalf or Achilles stiffness that has not eased after the first ten minutes: stop and tell the coach. Water along the way\nBased on RUN-EASY."
     },
     {
       "id": 161541979,
@@ -1601,7 +1601,7 @@
       "name": "Ramp test 37min - one-minute steps",
       "type": "WORKOUT",
       "sport_type": "VirtualRide",
-      "planned_tss": 51,
+      "planned_tss": 38,
       "duration_hours": 0.62,
       "duration_formatted": "37m",
       "workout_summary": null,
@@ -1629,9 +1629,9 @@
       "name": "Easy run 5km - HR 137-150 (Harry)",
       "type": "WORKOUT",
       "sport_type": "Run",
-      "planned_tss": 19,
-      "duration_hours": 0.48,
-      "duration_formatted": "28m38s",
+      "planned_tss": 22,
+      "duration_hours": 0.53,
+      "duration_formatted": "32m",
       "workout_summary": null,
       "has_terrain": false,
       "start_time": "17:00",
@@ -1643,13 +1643,13 @@
       "name": "LONG RUN 14km - HR 137-155",
       "type": "WORKOUT",
       "sport_type": "Run",
-      "planned_tss": 61,
+      "planned_tss": 60,
       "duration_hours": 1.34,
       "duration_formatted": "1h20m10s",
       "workout_summary": null,
       "has_terrain": false,
       "start_time": "09:30",
-      "description": "- 14km 75-85% LTHR\n\nThe week's key run. Back up from this Saturday's ten, the second step of the way back after the gap. Eighteen follows after the time trial week if this goes well\nAbout five fifty five to six fifteen per km on the flat. Walk the hills if that keeps heart rate under 155. Hold the lower half of the range for the first third, it may drift to 160 in the last third, no higher. Stop at the planned distance\nWater from the start, a gel at about forty five minutes. Proper meal after\nAchilles or calf stiffness that has not eased after the first ten minutes, or feeling unwell: cut it short and tell the coach\nBased on RUN-LONG."
+      "description": "- 14km 75-85% LTHR\n\nThe week's key run. Back up from Sunday's easy ten, the second step of the way back after the gap. Eighteen follows after the time trial week if this goes well\nAbout five fifty five to six fifteen per km on the flat. Walk the hills if that keeps heart rate under 155. Hold the lower half of the range for the first third, it may drift to 160 in the last third, no higher. Stop at the planned distance\nWater from the start, a gel at about forty five minutes. Proper meal after\nAchilles or calf stiffness that has not eased after the first ten minutes, or feeling unwell: cut it short and tell the coach\nBased on RUN-LONG."
     },
     {
       "id": 161541988,
@@ -1663,7 +1663,7 @@
       "workout_summary": "15m @170W | 25m @194W | 3\u00d715s / 2m45s rec | 7m @136W",
       "has_terrain": false,
       "start_time": "10:00",
-      "description": "- 15m ramp 50-75%\n\nAttack and hold 4x\n- 1m 125%\n- 4m 92%\n- 30s 150%\n- 3m 55%\n\n- 25m 68-75%\n\nSprints 3x\n- 15s freeride\n- 2m45s 55%\n\n- 7m 50%\n\nBased on BK-RACE-01. Each block is an SRC move: go with the attack, hold the group, sprint over the crest. Sprints are free ride, all out. Fuel sixty grams of carbs an hour\nRide it on the FTP Wednesday's ramp test sets. Legs flat after the first attack block: ride the rest as steady tempo and skip the sprints\nOr race SRC instead, if you feel like it. Time trial week follows, so no extra riding on top"
+      "description": "- 15m ramp 50-75%\n\nAttack and hold 4x\n- 1m 125%\n- 4m 92%\n- 30s 150%\n- 3m 55%\n\n- 25m 68-75%\n\nSprints 3x\n- 15s freeride\n- 2m45s 55%\n\n- 7m 50%\n\nEach block is an SRC move: go with the attack, hold the group, sprint over the crest. Sprints are free ride, all out. Fuel sixty grams of carbs an hour\nRide it on the FTP Wednesday's ramp test sets. Legs flat after the first attack block: ride the rest as steady tempo and skip the sprints\nOr race SRC instead, if you feel like it. Time trial week follows, so no extra riding on top\nBased on BK-RACE-01."
     },
     {
       "id": 152047211,
@@ -1694,7 +1694,7 @@
     "total_tss": 0,
     "activities_count": 0,
     "avg_hrv": 71.5,
-    "avg_resting_hr": 49.3
+    "avg_resting_hr": 49.0
   },
   "race_calendar": {
     "next_race": {
