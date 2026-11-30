@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-11-30T00:04:35.948725",
+    "last_updated": "2026-11-30T08:05:39.528688",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.95"
@@ -91,40 +91,40 @@
     "priority": 2,
     "signals": {
       "hrv": {
-        "status": "unavailable",
-        "value": null,
-        "baseline_7d": 71.5,
-        "delta_pct": null
+        "status": "green",
+        "value": 66.0,
+        "baseline_7d": 70.7,
+        "delta_pct": -6.6
       },
       "rhr": {
-        "status": "unavailable",
-        "value": null,
-        "baseline_7d": 48.7,
-        "delta_bpm": null
+        "status": "green",
+        "value": 51,
+        "baseline_7d": 49,
+        "delta_bpm": 2
       },
       "sleep": {
-        "status": "unavailable",
-        "hours": null,
-        "quality": null
+        "status": "green",
+        "hours": 8.55,
+        "quality": 2
       },
       "acwr": {
         "status": "amber",
         "value": 0.0
       },
       "ri": {
-        "status": "unavailable",
-        "value": null
+        "status": "green",
+        "value": 0.9
       },
       "tsb": {
         "status": "green",
-        "value": 17.4
+        "value": 21.0
       }
     },
     "signal_summary": {
-      "green": 1,
+      "green": 5,
       "amber": 1,
       "red": 0,
-      "unavailable": 4
+      "unavailable": 0
     },
     "phase_context": {
       "phase": "Taper",
@@ -148,8 +148,8 @@
   },
   "history": {
     "available": true,
-    "last_generated": "2026-10-18",
-    "age_days": 42,
+    "last_generated": "2026-11-30",
+    "age_days": 0,
     "total_months": 35,
     "history_confidence": "high"
   },
@@ -162,10 +162,10 @@
   },
   "current_status": {
     "fitness": {
-      "ctl": 32.19,
-      "atl": 14.76,
-      "tsb": 17.43,
-      "ramp_rate": -4.78,
+      "ctl": 31.3,
+      "atl": 10.26,
+      "tsb": 21.04,
+      "ramp_rate": -5.68,
       "fitness_source": "Decayed from yesterday (today's planned workouts not yet completed)"
     },
     "thresholds": {
@@ -203,12 +203,12 @@
     },
     "current_metrics": {
       "weight_kg": 79.4,
-      "resting_hr": 49,
-      "hrv": null,
-      "sleep_quality": null,
-      "sleep_hours": null,
-      "sleep_formatted": null,
-      "sleep_score": null,
+      "resting_hr": 51,
+      "hrv": 66.0,
+      "sleep_quality": 2,
+      "sleep_hours": 8.55,
+      "sleep_formatted": "8h33m",
+      "sleep_score": 88.0,
       "fatigue": null,
       "soreness": null,
       "stress": null,
@@ -225,7 +225,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": null,
+      "steps": 24,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -237,13 +237,13 @@
     }
   },
   "derived_metrics": {
-    "recovery_index": null,
-    "hrv_baseline_7d": 71.5,
-    "rhr_baseline_7d": 48.7,
+    "recovery_index": 0.9,
+    "hrv_baseline_7d": 70.7,
+    "rhr_baseline_7d": 49,
     "hrv_baseline_28d": 65.5,
     "rhr_baseline_28d": 50.7,
-    "latest_hrv": null,
-    "latest_rhr": null,
+    "latest_hrv": 66.0,
+    "latest_rhr": 51,
     "acwr": 0.0,
     "acwr_interpretation": "undertraining",
     "monotony": null,
@@ -255,7 +255,7 @@
     "multi_sport_detected": false,
     "strain": null,
     "stress_tolerance": null,
-    "load_recovery_ratio": null,
+    "load_recovery_ratio": 0.0,
     "tss_7d_total": 0,
     "tss_28d_total": 938.0,
     "zone_distribution_7d": {
@@ -532,13 +532,13 @@
       ],
       "basis": {
         "stream_1": {
-          "ctl_slope": null,
-          "acwr_trend": null,
+          "ctl_slope": -2.3,
+          "acwr_trend": "falling",
           "hard_day_pattern": 0.8,
           "weeks_available": 4
         },
         "stream_2": {
-          "planned_tss_delta": 6.35,
+          "planned_tss_delta": 5.98,
           "hard_sessions_planned": 1,
           "race_proximity": 12,
           "next_week_load": 1.23,
@@ -548,7 +548,7 @@
         "data_quality": "good",
         "stream_agreement": null
       },
-      "previous_phase": null,
+      "previous_phase": "Deload",
       "phase_duration_weeks": 1,
       "dossier_declared": null,
       "dossier_agreement": null
@@ -578,10 +578,10 @@
     "p_max": 1152,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-11-30T00:04:35.947647",
+    "calculation_timestamp": "2026-11-30T08:05:39.527789",
     "data_quality": {
-      "hrv_data_points": 6,
-      "rhr_data_points": 6,
+      "hrv_data_points": 7,
+      "rhr_data_points": 7,
       "activities_7d": 0,
       "activities_28d": 13,
       "planned_workouts_7d": 3,
@@ -1448,7 +1448,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 8819,
+      "steps": 10724,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -1461,13 +1461,13 @@
     {
       "date": "2026-11-30",
       "weight_kg": null,
-      "resting_hr": null,
-      "hrv_rmssd": null,
+      "resting_hr": 51,
+      "hrv_rmssd": 66.0,
       "hrv_sdnn": null,
-      "sleep_hours": null,
-      "sleep_formatted": null,
-      "sleep_quality": null,
-      "sleep_score": null,
+      "sleep_hours": 8.55,
+      "sleep_formatted": "8h33m",
+      "sleep_quality": 2,
+      "sleep_score": 88.0,
       "mental_energy": null,
       "avg_sleeping_hr": null,
       "vo2max": null,
@@ -1487,7 +1487,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": null,
+      "steps": 24,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -1511,21 +1511,21 @@
       "workout_summary": null,
       "has_terrain": false,
       "start_time": "18:00",
-      "description": "- 6km 72-82% LTHR\n\nRe-entry week: nothing logged from the nineteenth until Sunday's easy ten, so the calves and Achilles set the pace of the ramp this week, not the table. If something kept you off running in the gap, illness or a niggle, say so in the check-in before this run. Very easy, heart rate is the limit, stop at the planned distance\nAchilles or calf stiffness that has not eased after the first ten minutes: stop and tell the coach\nBased on RUN-EASY."
+      "description": "- 6km 72-82% LTHR\n\nRe-entry week and the first run back: nothing logged since the eighteenth and Sunday's ten did not happen, so the calves and Achilles set the pace of the ramp this week, not the table. If something kept you off running in the gap, illness or a niggle, say so in the check-in before this run. Very easy, heart rate is the limit, stop at the planned distance\nAchilles or calf stiffness that has not eased after the first ten minutes: stop and tell the coach\nBased on RUN-EASY."
     },
     {
-      "id": 161541977,
+      "id": 162383975,
       "date": "2026-12-01",
-      "name": "Run home 12km - HR 137-150",
+      "name": "Run home 10km - HR 137-150",
       "type": "WORKOUT",
       "sport_type": "Run",
-      "planned_tss": 46,
-      "duration_hours": 1.15,
-      "duration_formatted": "1h8m43s",
+      "planned_tss": 38,
+      "duration_hours": 0.95,
+      "duration_formatted": "57m16s",
       "workout_summary": null,
       "has_terrain": false,
       "start_time": "16:30",
-      "description": "- 12km 72-82% LTHR\n\nTake the bus most of the way and run the last twelve home, or the same distance from home if you are not in. Start around six minutes per km, heart rate is the limit, stop at the planned distance. Headlamp, reflective gear, traction shoes if it is icy\nIf Sunday's ten did not happen, stop at ten here: two short runs before a longer one\nCalf or Achilles stiffness that has not eased after the first ten minutes: stop and tell the coach. Water along the way\nBased on RUN-EASY."
+      "description": "- 10km 72-82% LTHR\n\nTake the bus most of the way and run the last ten home, or the same distance from home if you are not in. Start around six minutes per km, heart rate is the limit, stop at the planned distance. Headlamp, reflective gear, traction shoes if it is icy\nCut from twelve because Sunday's ten did not happen: two short runs before the long one\nCalf or Achilles stiffness that has not eased after the first ten minutes: stop and tell the coach. Water along the way\nBased on RUN-EASY."
     },
     {
       "id": 161541979,
@@ -1581,7 +1581,7 @@
       "workout_summary": null,
       "has_terrain": false,
       "start_time": "09:30",
-      "description": "- 14km 75-85% LTHR\n\nThe week's key run. Back up from Sunday's easy ten, the second step of the way back after the gap. Eighteen follows after the time trial week if this goes well\nAbout five fifty five to six fifteen per km on the flat. Walk the hills if that keeps heart rate under 155. Hold the lower half of the range for the first third, it may drift to 160 in the last third, no higher. Stop at the planned distance\nWater from the start, a gel at about forty five minutes. Proper meal after\nAchilles or calf stiffness that has not eased after the first ten minutes, or feeling unwell: cut it short and tell the coach\nBased on RUN-LONG."
+      "description": "- 14km 75-85% LTHR\n\nThe week's key run. Back up from Tuesday's ten, the next step of the way back after the gap. Eighteen follows after the time trial week if this goes well\nAbout five fifty five to six fifteen per km on the flat. Walk the hills if that keeps heart rate under 155. Hold the lower half of the range for the first third, it may drift to 160 in the last third, no higher. Stop at the planned distance\nWater from the start, a gel at about forty five minutes. Proper meal after\nAchilles or calf stiffness that has not eased after the first ten minutes, or feeling unwell: cut it short and tell the coach\nBased on RUN-LONG."
     },
     {
       "id": 161541988,
@@ -1589,7 +1589,7 @@
       "name": "Race prep 90min - attacks, crests, sprints",
       "type": "WORKOUT",
       "sport_type": "VirtualRide",
-      "planned_tss": 98,
+      "planned_tss": 85,
       "duration_hours": 1.5,
       "duration_formatted": "1h30m",
       "workout_summary": "15m @170W | 25m @194W | 3\u00d715s / 2m45s rec | 7m @136W",
@@ -1625,8 +1625,8 @@
     "total_training_formatted": "0s",
     "total_tss": 0,
     "activities_count": 0,
-    "avg_hrv": 71.5,
-    "avg_resting_hr": 48.7
+    "avg_hrv": 70.7,
+    "avg_resting_hr": 49.0
   },
   "race_calendar": {
     "next_race": {
