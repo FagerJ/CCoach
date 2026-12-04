@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-04T15:53:04.545865",
+    "last_updated": "2026-12-04T22:52:34.160970",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.95"
@@ -166,7 +166,7 @@
       "atl": 5.79,
       "tsb": 22.67,
       "ramp_rate": -5.16,
-      "fitness_source": "Decayed from yesterday (today's planned workouts not yet completed)"
+      "fitness_source": "From Intervals.icu API (reflects completed workouts)"
     },
     "thresholds": {
       "eftp": 267.4,
@@ -514,15 +514,14 @@
     },
     "consistency_index": 0.0,
     "consistency_details": {
-      "planned_days": 5,
+      "planned_days": 4,
       "completed_days": 0,
       "matched_days": 0,
       "planned_dates": [
         "2026-11-29",
         "2026-11-30",
         "2026-12-01",
-        "2026-12-02",
-        "2026-12-04"
+        "2026-12-02"
       ],
       "completed_dates": []
     },
@@ -540,11 +539,11 @@
           "weeks_available": 4
         },
         "stream_2": {
-          "planned_tss_delta": 6.51,
+          "planned_tss_delta": 4.71,
           "hard_sessions_planned": 1,
           "race_proximity": 8,
           "next_week_load": 1.23,
-          "plan_coverage_current_week": 0.6,
+          "plan_coverage_current_week": 0.4,
           "plan_coverage_next_week": 0.2
         },
         "data_quality": "good",
@@ -580,13 +579,13 @@
     "p_max": 1147,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-04T15:53:04.545172",
+    "calculation_timestamp": "2026-12-04T22:52:34.160080",
     "data_quality": {
       "hrv_data_points": 3,
       "rhr_data_points": 3,
       "activities_7d": 0,
       "activities_28d": 10,
-      "planned_workouts_7d": 5,
+      "planned_workouts_7d": 4,
       "ftp_history_days": {
         "indoor": 249,
         "outdoor": 0
@@ -1358,32 +1357,18 @@
   ],
   "planned_workouts": [
     {
-      "id": 161541984,
-      "date": "2026-12-04",
-      "name": "Easy run 5km - HR 137-150 (Harry)",
-      "type": "WORKOUT",
-      "sport_type": "Run",
-      "planned_tss": 18,
-      "duration_hours": 0.48,
-      "duration_formatted": "28m38s",
-      "workout_summary": null,
-      "has_terrain": false,
-      "start_time": "17:00",
-      "description": "- 5km 70-82% LTHR\n\nHarry pace and very easy. Nothing logged since the eighteenth, so this may be the first run back: heart rate is the limit, slower is better\nThursday's club reps are dropped, no fast running this week. If something kept you off running, illness or a niggle, say so in the check-in before this run\nCalf or Achilles stiffness that has not eased after the first ten minutes: walk Harry instead and tell the coach\nBased on RUN-EASY."
-    },
-    {
-      "id": 164012366,
+      "id": 164355516,
       "date": "2026-12-05",
-      "name": "LONG RUN 10km - HR 137-155",
+      "name": "Easy run 8km - HR 137-150",
       "type": "WORKOUT",
       "sport_type": "Run",
-      "planned_tss": 43,
-      "duration_hours": 0.95,
-      "duration_formatted": "57m16s",
+      "planned_tss": 30,
+      "duration_hours": 0.76,
+      "duration_formatted": "45m48s",
       "workout_summary": null,
       "has_terrain": false,
       "start_time": "09:30",
-      "description": "- 10km 75-85% LTHR\n\nCut from fourteen: Tuesday's ten did not happen either, so this is the longest run since the seventeenth and only the second run back. The calves and Achilles set the ramp, not the table\nAbout six minutes per km on the flat. Walk the hills if that keeps heart rate under 155. Hold the lower half of the range for the first third, no higher than 155 at the end. Stop at the planned distance\nWater along the way. Proper meal after\nAchilles or calf stiffness that has not eased after the first ten minutes, or feeling unwell: cut it short and tell the coach\nBased on RUN-LONG."
+      "description": "- 8km 72-82% LTHR\n\nFirst run back: Friday's five with Harry did not happen either, so nothing is logged since the seventeenth. Cut from the ten-km long run to an easy eight, because the calves and Achilles have had no running for over two weeks\nAbout six minutes per km or slower on the flat. Walk the hills if that keeps heart rate under 150. Stop at the planned distance even if it feels easy\nIf illness or a niggle kept you off, say so in the check-in before this run and skip it if you are still unwell\nAchilles or calf stiffness that has not eased after the first ten minutes: walk home and tell the coach\nBased on RUN-EASY."
     },
     {
       "id": 161541988,
@@ -1391,7 +1376,7 @@
       "name": "Race prep 90min - attacks, crests, sprints",
       "type": "WORKOUT",
       "sport_type": "VirtualRide",
-      "planned_tss": 98,
+      "planned_tss": 85,
       "duration_hours": 1.5,
       "duration_formatted": "1h30m",
       "workout_summary": "15m @170W | 25m @194W | 3\u00d715s / 2m45s rec | 7m @136W",
@@ -1415,12 +1400,12 @@
     }
   ],
   "workout_summary_stats": {
-    "attempted": 3,
+    "attempted": 2,
     "success": 1,
     "patternA": 1,
     "patternB": 0,
     "bail_no_workout_doc": 0,
-    "bail_no_match": 2
+    "bail_no_match": 1
   },
   "weekly_summary": {
     "total_training_hours": 0.0,
