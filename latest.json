@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-05T03:57:41.343767",
+    "last_updated": "2026-12-05T12:54:05.040390",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.95"
@@ -552,9 +552,9 @@
           "planned_tss_delta": 7.06,
           "hard_sessions_planned": 1,
           "race_proximity": 7,
-          "next_week_load": 1.23,
+          "next_week_load": 6.09,
           "plan_coverage_current_week": 0.4,
-          "plan_coverage_next_week": 0.2
+          "plan_coverage_next_week": 1.4
         },
         "data_quality": "good",
         "stream_agreement": null
@@ -589,7 +589,7 @@
     "p_max": 1146,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-05T03:57:41.342860",
+    "calculation_timestamp": "2026-12-05T12:54:05.039165",
     "data_quality": {
       "hrv_data_points": 2,
       "rhr_data_points": 2,
@@ -1341,6 +1341,76 @@
       "description": "- 15m ramp 50-75%\n\nAttack and hold 4x\n- 1m 125%\n- 4m 92%\n- 30s 150%\n- 3m 55%\n\n- 25m 68-75%\n\nSprints 3x\n- 15s freeride\n- 2m45s 55%\n\n- 7m 50%\n\nEach block is an SRC move: go with the attack, hold the group, sprint over the crest. Sprints are free ride, all out. Fuel sixty grams of carbs an hour\nWednesday's ramp test was not logged, so ride it on the current FTP and back off a step if the targets feel out of reach. Legs flat after the first attack block: ride the rest as steady tempo and skip the sprints\nOr race SRC instead, if you feel like it. Time trial week follows, so no extra riding on top\nBased on BK-RACE-01."
     },
     {
+      "id": 164479657,
+      "date": "2026-12-07",
+      "name": "Easy run 6km - HR 137-150",
+      "type": "WORKOUT",
+      "sport_type": "Run",
+      "planned_tss": 23,
+      "duration_hours": 0.57,
+      "duration_formatted": "34m21s",
+      "workout_summary": null,
+      "has_terrain": false,
+      "start_time": "18:00",
+      "description": "- 6km 72-82% LTHR\n\nFirst run back: nothing is logged since the eighteenth of November and the watch has sent no data since the thirtieth. If the watch is the problem and you have been running, say so in the check-in and this week changes\nAbout six minutes per km or slower on the flat, heart rate is the limit, stop at the planned distance even if it feels easy\nAchilles or calf stiffness that has not eased after the first ten minutes: walk home and tell the coach\nBased on RUN-EASY."
+    },
+    {
+      "id": 164479658,
+      "date": "2026-12-08",
+      "name": "Run home 10km - HR 137-150",
+      "type": "WORKOUT",
+      "sport_type": "Run",
+      "planned_tss": 38,
+      "duration_hours": 0.95,
+      "duration_formatted": "57m16s",
+      "workout_summary": null,
+      "has_terrain": false,
+      "start_time": "16:30",
+      "description": "- 10km 72-82% LTHR\n\nTake the bus most of the way and run the last ten kilometres home, or the same distance from home if you are not in. Start around six minutes per km, heart rate is the limit, stop at the planned distance. Headlamp, reflective gear, traction shoes if it is icy\nThis run and Monday's decide Saturday: both done with quiet calves and the time trial is on\nCalf or Achilles stiffness that has not eased after the first ten minutes: stop and tell the coach. Water along the way\nBased on RUN-EASY."
+    },
+    {
+      "id": 164479659,
+      "date": "2026-12-09",
+      "name": "Ramp test 37min - one-minute steps",
+      "type": "WORKOUT",
+      "sport_type": "VirtualRide",
+      "planned_tss": 51,
+      "duration_hours": 0.62,
+      "duration_formatted": "37m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "start_time": "19:15",
+      "description": "Warmup\n- 5m ramp 40-50%\n- 5m 55-60%\n\nRamp\n- 1m 50% 85-95rpm\n- 1m 56% 85-95rpm\n- 1m 62% 85-95rpm\n- 1m 68% 85-95rpm\n- 1m 74% 85-95rpm\n- 1m 80% 85-95rpm\n- 1m 86% 85-95rpm\n- 1m 92% 85-95rpm\n- 1m 98% 85-95rpm\n- 1m 104% 85-95rpm\n- 1m 110% 85-95rpm\n- 1m 116% 85-95rpm\n- 1m 122% 85-95rpm\n- 1m 128% 85-95rpm\n- 1m 134% 85-95rpm\n- 1m 140% 85-95rpm\n- 1m 146% 85-95rpm\n\nCooldown\n- 10m ramp 55-40%\n\nCarried over again, and it replaces the tempo ride in time trial week: it is short, it is off the legs that matter on Saturday, and it sets the bike zones for the winter. The indoor FTP of 290 dates from July and MyWhoosh has you at 276\nRide each step until you can no longer hold it or cadence collapses, then spin easy. The late steps are a ceiling, not a goal. Fan on, bottle full, eat normally beforehand\nClub session tomorrow: once the test is done, spin easy and get off\nBased on BK-TEST-02."
+    },
+    {
+      "id": 164479660,
+      "date": "2026-12-10",
+      "name": "NSRC 5x1 loop - CAPPED 4:25-4:30/km",
+      "type": "WORKOUT",
+      "sport_type": "Run",
+      "planned_tss": 50,
+      "duration_hours": 0.83,
+      "duration_formatted": "50m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "start_time": "18:00",
+      "description": "- Club session, everyone at their own pace: warm up two loops easy, then four relaxed strides\n- Main set: five reps of one loop at ten k race pace, with a short walk and jog back to the start between reps, about ninety seconds\n- Cool down two loops easy\n- Fager: every rep at four twenty-five to four thirty per km, not faster, whatever the group runs. Heart rate over one eighty before the last half of a rep: ease off\n- It is a sharpener two days before the time trial, not a workout. Finish knowing you had more\n- Calves tighten in the warm-up or any rep: stop the reps, jog the loops easy and tell the coach\n- No runs on Monday or Tuesday this week: skip the reps and run the loops easy\nBased on the club session format."
+    },
+    {
+      "id": 164479661,
+      "date": "2026-12-11",
+      "name": "Easy run 4km + strides - HR 137-150 (Harry)",
+      "type": "WORKOUT",
+      "sport_type": "Run",
+      "planned_tss": 17,
+      "duration_hours": 0.42,
+      "duration_formatted": "25m22s",
+      "workout_summary": "20m2s @136bpm | 4\u00d720s / 1m rec",
+      "has_terrain": false,
+      "start_time": "17:00",
+      "description": "- 3.5km 70-80% LTHR\n\nStrides 4x\n- 20s 112-120% Pace\n- 1m 60-75% LTHR\n\nWith Harry, very easy, then four relaxed strides once he is home or on a flat stretch. Time trial tomorrow morning: lay out kit, eat a normal carb-rich dinner, lights out early\nCalves not quiet: skip the strides\nBased on RUN-EASY."
+    },
+    {
       "id": 152047211,
       "date": "2026-12-12",
       "name": "10k time trial",
@@ -1353,15 +1423,28 @@
       "has_terrain": false,
       "start_time": "10:00",
       "description": ""
+    },
+    {
+      "id": 164479663,
+      "date": "2026-12-13",
+      "name": "Race prep 90min - attacks, crests, sprints",
+      "type": "WORKOUT",
+      "sport_type": "VirtualRide",
+      "planned_tss": 98,
+      "duration_hours": 1.5,
+      "duration_formatted": "1h30m",
+      "workout_summary": "15m @170W | 25m @194W | 3\u00d715s / 2m45s rec | 7m @136W",
+      "has_terrain": false,
+      "start_time": "10:00"
     }
   ],
   "workout_summary_stats": {
-    "attempted": 2,
-    "success": 1,
-    "patternA": 1,
+    "attempted": 7,
+    "success": 3,
+    "patternA": 3,
     "patternB": 0,
-    "bail_no_workout_doc": 0,
-    "bail_no_match": 1
+    "bail_no_workout_doc": 1,
+    "bail_no_match": 4
   },
   "weekly_summary": {
     "total_training_hours": 0.0,
