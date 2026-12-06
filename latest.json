@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-06T02:17:20.816458",
+    "last_updated": "2026-12-06T10:38:45.774449",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.95"
@@ -548,8 +548,8 @@
           "weeks_available": 4
         },
         "stream_2": {
-          "planned_tss_delta": 10.44,
-          "hard_sessions_planned": 1,
+          "planned_tss_delta": 6.63,
+          "hard_sessions_planned": 0,
           "race_proximity": 6,
           "next_week_load": 6.09,
           "plan_coverage_current_week": 0.2,
@@ -588,7 +588,7 @@
     "p_max": 1145,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-06T02:17:20.815361",
+    "calculation_timestamp": "2026-12-06T10:38:45.773574",
     "data_quality": {
       "hrv_data_points": 1,
       "rhr_data_points": 1,
@@ -1267,18 +1267,18 @@
   ],
   "planned_workouts": [
     {
-      "id": 161541988,
+      "id": 164786395,
       "date": "2026-12-06",
-      "name": "Race prep 90min - attacks, crests, sprints",
+      "name": "Re-entry ride 60min - 2 attack blocks",
       "type": "WORKOUT",
       "sport_type": "VirtualRide",
-      "planned_tss": 85,
-      "duration_hours": 1.5,
-      "duration_formatted": "1h30m",
-      "workout_summary": "15m @170W | 25m @194W | 3\u00d715s / 2m45s rec | 7m @136W",
+      "planned_tss": 54,
+      "duration_hours": 1.0,
+      "duration_formatted": "1h",
+      "workout_summary": null,
       "has_terrain": false,
       "start_time": "10:00",
-      "description": "- 15m ramp 50-75%\n\nAttack and hold 4x\n- 1m 125%\n- 4m 92%\n- 30s 150%\n- 3m 55%\n\n- 25m 68-75%\n\nSprints 3x\n- 15s freeride\n- 2m45s 55%\n\n- 7m 50%\n\nEach block is an SRC move: go with the attack, hold the group, sprint over the crest. Sprints are free ride, all out. Fuel sixty grams of carbs an hour\nWednesday's ramp test was not logged, so ride it on the current FTP and back off a step if the targets feel out of reach. Legs flat after the first attack block: ride the rest as steady tempo and skip the sprints\nOr race SRC instead, if you feel like it. Time trial week follows, so no extra riding on top\nBased on BK-RACE-01."
+      "description": "- 15m ramp 50-72%\n\nAttack and hold 2x\n- 1m 115%\n- 4m 88%\n- 30s 130%\n- 3m 55%\n\n- 20m 65-72%\n\n- 8m ramp 60-45%\n\nCut from the ninety minute race prep: this is the first session after eighteen days with nothing logged, so the attacks are softer, there are only two blocks and no sprints. Treat it as waking the legs up, not as a race simulation, and do not race SRC instead today\nThe FTP is from July and probably high, so if the attack targets feel out of reach, drop a step and hold it steady. Feeling unwell or flat after the warmup: ride the whole thing easy at the steady target and stop at forty five minutes\nPlease send a check-in today saying why training stopped, illness or a niggle changes this week's plan. Time trial week follows, so nothing extra on top\nBased on BK-RACE-01."
     },
     {
       "id": 164479657,
@@ -1381,11 +1381,11 @@
   ],
   "workout_summary_stats": {
     "attempted": 6,
-    "success": 3,
-    "patternA": 3,
+    "success": 2,
+    "patternA": 2,
     "patternB": 0,
     "bail_no_workout_doc": 1,
-    "bail_no_match": 3
+    "bail_no_match": 4
   },
   "weekly_summary": {
     "total_training_hours": 0.0,
