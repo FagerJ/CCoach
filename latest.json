@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-17T03:31:06.958288",
+    "last_updated": "2026-12-17T10:31:01.019643",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.95"
@@ -437,7 +437,7 @@
           "weeks_available": 4
         },
         "stream_2": {
-          "planned_tss_delta": 10.19,
+          "planned_tss_delta": 8.62,
           "hard_sessions_planned": 2,
           "race_proximity": null,
           "next_week_load": null,
@@ -477,7 +477,7 @@
     "p_max": 1132,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-17T03:31:06.957395",
+    "calculation_timestamp": "2026-12-17T10:31:01.018940",
     "data_quality": {
       "hrv_data_points": 0,
       "rhr_data_points": 1,
@@ -814,18 +814,18 @@
   ],
   "planned_workouts": [
     {
-      "id": 167573964,
+      "id": 169934600,
       "date": "2026-12-17",
-      "name": "NSRC 3x2 loops tempo - CAPPED 5:00-5:10/km",
+      "name": "NSRC club run - easy loops only, no tempo reps",
       "type": "WORKOUT",
       "sport_type": "Run",
-      "planned_tss": 55,
-      "duration_hours": 1.0,
-      "duration_formatted": "1h",
+      "planned_tss": 35,
+      "duration_hours": 0.92,
+      "duration_formatted": "55m",
       "workout_summary": null,
       "has_terrain": false,
       "start_time": "18:00",
-      "description": "- Club session: warm up easy for two loops, then four relaxed strides\n- Main set: three reps of two loops each at tempo effort, comfortably hard, one easy loop of jogging between reps\n- Cool down easy for two loops\n\nThe club runs the same reps at their own tempo effort, the pace you could hold for well over an hour\nYour cap: five minutes to five ten per km, no faster, heart rate under about one seventy. Let the group go\nFirst faster running after four weeks off, and your calves stiffen when speed comes back after a layoff. These are a reload, not a test\nNo runs on Monday or Tuesday, or calves still stiff after the warm up: skip the reps and jog the loops easy\nBased on RUN-TEMPO, in the club session format."
+      "description": "- Club session: warm up easy with the group for two loops, no strides\n- Main set: while the club runs its tempo reps, jog the loops easy, conversational the whole way, heart rate under about one fifty\n- Cool down easy for two loops, or stop earlier if you have had enough\n\nChanged this morning: the only run in four weeks is Saturday's time trial, so the calves have had no easy running yet before speed comes back. Easy loops give them that, with the group for company\nLet the group go on every rep. Walk a hill if heart rate climbs\nCalf or Achilles stiffness that has not eased after the warm up: walk back and tell the coach\nBased on RUN-EASY, in the club session format."
     },
     {
       "id": 167573965,
