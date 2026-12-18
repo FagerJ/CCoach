@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-18T20:43:20.132564",
+    "last_updated": "2026-12-18T23:54:09.063687",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.95"
@@ -437,7 +437,7 @@
           "weeks_available": 4
         },
         "stream_2": {
-          "planned_tss_delta": 7.84,
+          "planned_tss_delta": 4.81,
           "hard_sessions_planned": 1,
           "race_proximity": null,
           "next_week_load": null,
@@ -477,7 +477,7 @@
     "p_max": 1131,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-18T20:43:20.131868",
+    "calculation_timestamp": "2026-12-18T23:54:09.062766",
     "data_quality": {
       "hrv_data_points": 0,
       "rhr_data_points": 1,
@@ -828,18 +828,18 @@
       "description": "- 4km 70-82% LTHR\n\nHarry pace, the day between the club session and the long run. Slower is better\nCalves stiff from Thursday and not easing: walk Harry instead and tell the coach\nBased on RUN-EASY."
     },
     {
-      "id": 167573966,
+      "id": 170654123,
       "date": "2026-12-19",
-      "name": "LONG RUN 12km - HR 137-155",
+      "name": "Easy run 8km - HR under 150",
       "type": "WORKOUT",
       "sport_type": "Run",
-      "planned_tss": 58,
-      "duration_hours": 1.2,
-      "duration_formatted": "1h12m",
+      "planned_tss": 29,
+      "duration_hours": 0.76,
+      "duration_formatted": "45m48s",
       "workout_summary": null,
       "has_terrain": false,
       "start_time": "09:30",
-      "description": "- 12km 75-85% LTHR\n\nThe week's key run, and the first long one since mid-November. About five fifty five to six fifteen per km on the flat. Walk the hills if that keeps heart rate under 155. Hold the lower half of the range for the first third, it may drift to 160 in the last third, no higher. Stop at the planned distance\nWater from the start, a gel at about forty five minutes. Proper meal after\nAchilles or calf stiffness that has not eased after the first ten minutes, or feeling unwell: cut it short and tell the coach\nBased on RUN-LONG."
+      "description": "- 8km 70-82% LTHR\n\nChanged from the twelve kilometre long run: since the time trial on the twelfth, the club run and the Harry run were both missed, so there has been no easy running this week. A twelve kilometre first long run off one run in five weeks is too big a jump for the calves and Achilles. This rebuilds the long run from a safe base, and it goes back up next week\nConversational the whole way, heart rate is the limit, walk the hills if it climbs. Stop at the planned distance even if it feels easy\nWater with you. Proper meal after\nAchilles or calf stiffness that has not eased after the first ten minutes, or feeling unwell: cut it short and tell the coach\nBased on RUN-EASY."
     },
     {
       "id": 167573967,
