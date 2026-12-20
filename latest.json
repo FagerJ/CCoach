@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-19T21:53:47.142197",
+    "last_updated": "2026-12-20T00:15:52.201678",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.95"
@@ -117,7 +117,7 @@
       },
       "tsb": {
         "status": "green",
-        "value": 17.3
+        "value": 14.6
       }
     },
     "signal_summary": {
@@ -140,7 +140,7 @@
   "history": {
     "available": true,
     "last_generated": "2026-11-30",
-    "age_days": 19,
+    "age_days": 20,
     "total_months": 35,
     "history_confidence": "high"
   },
@@ -153,17 +153,17 @@
   },
   "current_status": {
     "fitness": {
-      "ctl": 21.24,
-      "atl": 3.96,
-      "tsb": 17.28,
-      "ramp_rate": -2.28,
+      "ctl": 21.41,
+      "atl": 6.78,
+      "tsb": 14.63,
+      "ramp_rate": -3.1,
       "fitness_source": "Decayed from yesterday (today's planned workouts not yet completed)"
     },
     "thresholds": {
-      "eftp": 263.4,
-      "w_prime": 22412,
+      "eftp": 263.1,
+      "w_prime": 22390,
       "w_prime_kj": 22.4,
-      "p_max": 1130,
+      "p_max": 1129,
       "vo2max": null,
       "sports": {
         "cycling": {
@@ -231,8 +231,8 @@
     "recovery_index": null,
     "hrv_baseline_7d": null,
     "rhr_baseline_7d": null,
-    "hrv_baseline_28d": 70.0,
-    "rhr_baseline_28d": 49.6,
+    "hrv_baseline_28d": 70.7,
+    "rhr_baseline_28d": 49.7,
     "latest_hrv": null,
     "latest_rhr": null,
     "acwr": 0.0,
@@ -328,12 +328,12 @@
       "power_curve_delta": {
         "window_days": 28,
         "current_window": {
-          "start": "2026-11-22",
-          "end": "2026-12-19"
+          "start": "2026-11-23",
+          "end": "2026-12-20"
         },
         "previous_window": {
-          "start": "2026-10-25",
-          "end": "2026-11-21"
+          "start": "2026-10-26",
+          "end": "2026-11-22"
         },
         "anchors": null,
         "rotation_index": null,
@@ -342,12 +342,12 @@
       "hr_curve_delta": {
         "window_days": 28,
         "current_window": {
-          "start": "2026-11-22",
-          "end": "2026-12-19"
+          "start": "2026-11-23",
+          "end": "2026-12-20"
         },
         "previous_window": {
-          "start": "2026-10-25",
-          "end": "2026-11-21"
+          "start": "2026-10-26",
+          "end": "2026-11-22"
         },
         "anchors": {
           "60s": {
@@ -378,8 +378,8 @@
         "note": "No sustainability data available.",
         "window": {
           "days": 42,
-          "start": "2026-11-08",
-          "end": "2026-12-19"
+          "start": "2026-11-09",
+          "end": "2026-12-20"
         }
       }
     },
@@ -389,13 +389,13 @@
       "completed_days": 0,
       "matched_days": 0,
       "planned_dates": [
-        "2026-12-13",
         "2026-12-14",
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
         "2026-12-18",
-        "2026-12-19"
+        "2026-12-19",
+        "2026-12-20"
       ],
       "completed_dates": []
     },
@@ -407,17 +407,17 @@
       ],
       "basis": {
         "stream_1": {
-          "ctl_slope": -5.9,
+          "ctl_slope": -5.8,
           "acwr_trend": "stable",
           "hard_day_pattern": 0,
           "weeks_available": 4
         },
         "stream_2": {
-          "planned_tss_delta": 16.14,
+          "planned_tss_delta": 23.19,
           "hard_sessions_planned": 1,
           "race_proximity": null,
           "next_week_load": 13.79,
-          "plan_coverage_current_week": 0.6,
+          "plan_coverage_current_week": 0.4,
           "plan_coverage_next_week": 2.0
         },
         "data_quality": "good",
@@ -447,21 +447,21 @@
       "benchmark_percentage": null,
       "seasonal_expected": null
     },
-    "eftp": 263.4,
-    "w_prime": 22412,
+    "eftp": 263.1,
+    "w_prime": 22390,
     "w_prime_kj": 22.4,
-    "p_max": 1130,
+    "p_max": 1129,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-19T21:53:47.141300",
+    "calculation_timestamp": "2026-12-20T00:15:52.200771",
     "data_quality": {
       "hrv_data_points": 0,
       "rhr_data_points": 0,
       "activities_7d": 0,
       "activities_28d": 1,
-      "planned_workouts_7d": 9,
+      "planned_workouts_7d": 10,
       "ftp_history_days": {
-        "indoor": 264,
+        "indoor": 265,
         "outdoor": 0
       }
     }
@@ -514,45 +514,6 @@
     }
   ],
   "wellness_data": [
-    {
-      "date": "2026-12-13",
-      "weight_kg": null,
-      "resting_hr": null,
-      "hrv_rmssd": null,
-      "hrv_sdnn": null,
-      "sleep_hours": null,
-      "sleep_formatted": null,
-      "sleep_quality": null,
-      "sleep_score": null,
-      "mental_energy": null,
-      "avg_sleeping_hr": null,
-      "vo2max": null,
-      "fatigue": null,
-      "soreness": null,
-      "stress": null,
-      "mood": null,
-      "motivation": null,
-      "injury": null,
-      "hydration": null,
-      "spO2": null,
-      "blood_glucose": null,
-      "systolic": null,
-      "diastolic": null,
-      "baevsky_si": null,
-      "lactate": null,
-      "respiration": null,
-      "body_fat_pct": null,
-      "abdomen_cm": null,
-      "steps": null,
-      "hydration_volume_l": null,
-      "kcal_consumed": null,
-      "carbohydrates_g": null,
-      "protein_g": null,
-      "fat_g": null,
-      "menstrual_phase": null,
-      "menstrual_phase_predicted": null,
-      "readiness": null
-    },
     {
       "date": "2026-12-14",
       "weight_kg": null,
@@ -786,23 +747,48 @@
       "menstrual_phase": null,
       "menstrual_phase_predicted": null,
       "readiness": null
+    },
+    {
+      "date": "2026-12-20",
+      "weight_kg": null,
+      "resting_hr": null,
+      "hrv_rmssd": null,
+      "hrv_sdnn": null,
+      "sleep_hours": null,
+      "sleep_formatted": null,
+      "sleep_quality": null,
+      "sleep_score": null,
+      "mental_energy": null,
+      "avg_sleeping_hr": null,
+      "vo2max": null,
+      "fatigue": null,
+      "soreness": null,
+      "stress": null,
+      "mood": null,
+      "motivation": null,
+      "injury": null,
+      "hydration": null,
+      "spO2": null,
+      "blood_glucose": null,
+      "systolic": null,
+      "diastolic": null,
+      "baevsky_si": null,
+      "lactate": null,
+      "respiration": null,
+      "body_fat_pct": null,
+      "abdomen_cm": null,
+      "steps": null,
+      "hydration_volume_l": null,
+      "kcal_consumed": null,
+      "carbohydrates_g": null,
+      "protein_g": null,
+      "fat_g": null,
+      "menstrual_phase": null,
+      "menstrual_phase_predicted": null,
+      "readiness": null
     }
   ],
   "planned_workouts": [
-    {
-      "id": 170654123,
-      "date": "2026-12-19",
-      "name": "Easy run 8km - HR under 150",
-      "type": "WORKOUT",
-      "sport_type": "Run",
-      "planned_tss": 29,
-      "duration_hours": 0.76,
-      "duration_formatted": "45m48s",
-      "workout_summary": null,
-      "has_terrain": false,
-      "start_time": "09:30",
-      "description": "- 8km 70-82% LTHR\n\nChanged from the twelve kilometre long run: since the time trial on the twelfth, the club run and the Harry run were both missed, so there has been no easy running this week. A twelve kilometre first long run off one run in five weeks is too big a jump for the calves and Achilles. This rebuilds the long run from a safe base, and it goes back up next week\nConversational the whole way, heart rate is the limit, walk the hills if it climbs. Stop at the planned distance even if it feels easy\nWater with you. Proper meal after\nAchilles or calf stiffness that has not eased after the first ten minutes, or feeling unwell: cut it short and tell the coach\nBased on RUN-EASY."
-    },
     {
       "id": 167573967,
       "date": "2026-12-20",
@@ -954,7 +940,8 @@
       "duration_formatted": "1h13m30s",
       "workout_summary": "15m @166W | 20m @186W | 2\u00d715s / 2m45s rec | 7m @142W",
       "has_terrain": false,
-      "start_time": "10:00"
+      "start_time": "10:00",
+      "description": "- 15m ramp 50-72%\n\nAttack and hold 3x\n- 1m 120%\n- 4m 90%\n- 30s 140%\n- 3m 55%\n\n- 20m 65-72%\n\nSprints 2x\n- 15s freeride\n- 2m45s 55%\n\n- 7m ramp 60-45%\n\nEach block is an SRC move: go with the attack, hold the group, sprint over the crest. Sprints are free ride, all out. Fuel sixty grams of carbs an hour\nLegs flat after the first attack block: ride the rest as steady tempo and skip the sprints\nOr race SRC instead, if the week went to plan and you feel like it\nBased on BK-RACE-01."
     },
     {
       "id": 170798078,
@@ -968,16 +955,16 @@
       "workout_summary": null,
       "has_terrain": false,
       "start_time": "12:00",
-      "description_preview": "After the ride or after SRC. Technique and moderate loads, effort six to seven out of ten\n- Warm up: band pull-aparts, scap push-ups, bodyweight squats, then two light ramp-up sets\n- Romanian deadlift: three sets of six, hips back, soft knees"
+      "description": "After the ride or after SRC. Technique and moderate loads, effort six to seven out of ten\n\n- Warm up: band pull-aparts, scap push-ups, bodyweight squats, then two light ramp-up sets\n- Romanian deadlift: three sets of six, hips back, soft knees\n- Single-leg calf raise with the dumbbell: three sets of ten per leg, slow on the way down\n- Band pull-aparts: two sets of fifteen\n\nBased on GYM_PLAN H3."
     }
   ],
   "workout_summary_stats": {
-    "attempted": 8,
+    "attempted": 7,
     "success": 2,
     "patternA": 2,
     "patternB": 0,
     "bail_no_workout_doc": 5,
-    "bail_no_match": 6
+    "bail_no_match": 5
   },
   "weekly_summary": {
     "total_training_hours": 0.0,
