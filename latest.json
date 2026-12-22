@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-22T18:15:33.901380",
+    "last_updated": "2026-12-22T23:24:04.109357",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.95"
@@ -411,7 +411,7 @@
           "weeks_available": 4
         },
         "stream_2": {
-          "planned_tss_delta": 13.32,
+          "planned_tss_delta": 13.01,
           "hard_sessions_planned": 2,
           "race_proximity": null,
           "next_week_load": null,
@@ -449,7 +449,7 @@
     "p_max": 1127,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-22T18:15:33.900746",
+    "calculation_timestamp": "2026-12-22T23:24:04.108153",
     "data_quality": {
       "hrv_data_points": 0,
       "rhr_data_points": 0,
@@ -791,9 +791,9 @@
       "name": "Run home 6km - HR 137-150",
       "type": "WORKOUT",
       "sport_type": "Run",
-      "planned_tss": 22,
-      "duration_hours": 0.57,
-      "duration_formatted": "34m21s",
+      "planned_tss": 26,
+      "duration_hours": 0.6,
+      "duration_formatted": "36m",
       "workout_summary": null,
       "has_terrain": false,
       "start_time": "16:30",
@@ -825,21 +825,21 @@
       "workout_summary": null,
       "has_terrain": false,
       "start_time": "20:30",
-      "description": "After the ride, or earlier in the day if that suits you better. Technique and moderate loads, effort six out of ten\n\n- Warm up: band pull-aparts, scap push-ups, bodyweight squats, then two light ramp-up sets\n- Deadlift: four sets of three, two to three minutes between sets, flat back, bar close\n- Bulgarian split squat with the dumbbell: two sets of six per leg\n\nSteady loops tomorrow, so stop well short of failure\nBased on GYM_PLAN H2."
+      "description": "After the ride, or earlier in the day if that suits you better. Technique and moderate loads, effort six out of ten\n\n- Warm up: band pull-aparts, scap push-ups, bodyweight squats, then two light ramp-up sets\n- Deadlift: four sets of three, two to three minutes between sets, flat back, bar close\n- Bulgarian split squat with the dumbbell: two sets of six per leg\n\nClub loops tomorrow, so stop well short of failure\nBased on GYM_PLAN H2."
     },
     {
-      "id": 170798073,
+      "id": 172561629,
       "date": "2026-12-24",
-      "name": "NSRC 4x1 loop steady - CAPPED 5:15-5:25/km",
+      "name": "NSRC loops easy - HR 137-150",
       "type": "WORKOUT",
       "sport_type": "Run",
-      "planned_tss": 48,
-      "duration_hours": 1.0,
-      "duration_formatted": "1h",
+      "planned_tss": 34,
+      "duration_hours": 0.83,
+      "duration_formatted": "50m",
       "workout_summary": null,
       "has_terrain": false,
       "start_time": "10:00",
-      "description": "- Club session format, loops of about eight hundred and eighty metres. Christmas Eve: if the club meets, run it with them, otherwise run it solo on the same loop in the morning\n- Warm up: three loops easy, heart rate under one fifty, then four relaxed strides, smooth and tall\n- Main set: four times one loop steady, capped at five fifteen to five twenty-five per km, with one loop easy jog between. The club runs the same loops at their own steady pace\n- Cool down: two loops easy\n\nThe first faster running since the time trial, deliberately slower than marathon pace: the calves decide when real tempo comes back, not the watch. Heart rate backstop under one seventy\nNo runs on Monday or Tuesday: skip the steady loops and jog them all easy\nCalf or Achilles stiffness that has not eased after the warm up: jog home easy and tell the coach\nBased on RUN-TEMPO, in the club session format."
+      "description": "- Club session format, loops of about eight hundred and eighty metres. Christmas Eve: if the club meets, run with them at the back, otherwise run it solo on the same loop in the morning\n- Warm up: two loops very easy, heart rate under one fifty\n- Main part: six loops easy, heart rate under one fifty, walk a stretch if it climbs. No steady loops this week\n- Finish: four relaxed strides, smooth and tall, only if the calves feel fine\n\nNothing logged since the time trial on the twelfth and both runs this week missed, so Thursday is easy volume, not the first faster running. The capped steady loops come back once a few easy runs have landed\nCalf or Achilles stiffness that has not eased after the warm up: jog home easy and tell the coach\nBased on RUN-EASY, in the club session format."
     },
     {
       "id": 170798074,
@@ -861,9 +861,9 @@
       "name": "Long run 8km - HR 137-155",
       "type": "WORKOUT",
       "sport_type": "Run",
-      "planned_tss": 34,
-      "duration_hours": 0.76,
-      "duration_formatted": "45m48s",
+      "planned_tss": 38,
+      "duration_hours": 0.8,
+      "duration_formatted": "48m",
       "workout_summary": null,
       "has_terrain": false,
       "start_time": "10:00",
