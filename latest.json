@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-27T01:44:37.371912",
+    "last_updated": "2026-12-27T07:47:52.952013",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.95"
@@ -117,7 +117,7 @@
       },
       "tsb": {
         "status": "green",
-        "value": 12.8
+        "value": 16.3
       }
     },
     "signal_summary": {
@@ -153,10 +153,10 @@
   },
   "current_status": {
     "fitness": {
-      "ctl": 18.43,
-      "atl": 5.65,
-      "tsb": 12.78,
-      "ramp_rate": -2.31,
+      "ctl": 17.56,
+      "atl": 1.26,
+      "tsb": 16.3,
+      "ramp_rate": -3.18,
       "fitness_source": "Decayed from yesterday (today's planned workouts not yet completed)"
     },
     "thresholds": {
@@ -411,7 +411,7 @@
           "weeks_available": 4
         },
         "stream_2": {
-          "planned_tss_delta": 23.19,
+          "planned_tss_delta": 18.81,
           "hard_sessions_planned": 1,
           "race_proximity": 90,
           "next_week_load": 9.76,
@@ -449,7 +449,7 @@
     "p_max": 1121,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-27T01:44:37.370996",
+    "calculation_timestamp": "2026-12-27T07:47:52.951103",
     "data_quality": {
       "hrv_data_points": 0,
       "rhr_data_points": 0,
@@ -786,18 +786,18 @@
   ],
   "planned_workouts": [
     {
-      "id": 170798077,
+      "id": 174101525,
       "date": "2026-12-27",
-      "name": "Race prep 75min - 3 attack blocks, 2 sprints",
+      "name": "Endurance 60min - 5 surges of 30s",
       "type": "WORKOUT",
       "sport_type": "VirtualRide",
-      "planned_tss": 64,
-      "duration_hours": 1.23,
-      "duration_formatted": "1h14m",
-      "workout_summary": "15m @166W | 20m @186W | 2\u00d715s / 2m45s rec | 7m @142W",
+      "planned_tss": 50,
+      "duration_hours": 1.04,
+      "duration_formatted": "1h2m30s",
+      "workout_summary": "10m @150W | 10m @186W | 5\u00d74m30s @190W / 30s rec | 12m30s @186W | 5m @150W",
       "has_terrain": false,
       "start_time": "10:00",
-      "description": "- 15m ramp 50-72%\n\nAttack and hold 3x\n- 1m 120%\n- 4m 90%\n- 30s 140%\n- 3m 55%\n\n- 20m 65-72%\n\nSprints 2x\n- 15s freeride\n- 2m45s 55%\n\n- 7m ramp 60-45%\n\nEach block is an SRC move: go with the attack, hold the group, sprint over the crest. Sprints are free ride, all out. Fuel sixty grams of carbs an hour\nLegs flat after the first attack block: ride the rest as steady tempo and skip the sprints\nOr race SRC instead, if the week went to plan and you feel like it\nBased on BK-RACE-01."
+      "description": "Warmup\n- 10m ramp 45-65%\n\n- 10m 65-72% 85-95rpm\n\nSurges 5x\n- 4m30s 68-72% 85-95rpm\n- 30s 110% 95-100rpm\n\n- 12m30s 65-72% 85-95rpm\n\nCooldown\n- 5m ramp 65-45%\n\nFirst ride back after two weeks with nothing logged, so the attack blocks and sprints wait. The surges are brisk, not sprints: settle straight back to the steady target after each one\nLegs heavy or unwell: skip the surges and ride it all steady, or stop early\nFuel with a bottle of carb drink\nBased on BK-END-01."
     },
     {
       "id": 170798078,
