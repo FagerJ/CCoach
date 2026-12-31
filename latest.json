@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-31T08:46:12.107270",
+    "last_updated": "2026-12-31T16:52:55.564725",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.95"
@@ -117,7 +117,7 @@
       },
       "tsb": {
         "status": "green",
-        "value": 10.5
+        "value": 15.2
       }
     },
     "signal_summary": {
@@ -153,10 +153,10 @@
   },
   "current_status": {
     "fitness": {
-      "ctl": 16.86,
-      "atl": 6.37,
-      "tsb": 10.49,
-      "ramp_rate": -2.0,
+      "ctl": 15.96,
+      "atl": 0.71,
+      "tsb": 15.25,
+      "ramp_rate": -2.9,
       "fitness_source": "Decayed from yesterday (today's planned workouts not yet completed)"
     },
     "thresholds": {
@@ -449,7 +449,7 @@
     "p_max": 1117,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-31T08:46:12.106583",
+    "calculation_timestamp": "2026-12-31T16:52:55.563825",
     "data_quality": {
       "hrv_data_points": 0,
       "rhr_data_points": 0,
