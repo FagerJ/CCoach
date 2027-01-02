@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2027-01-02T00:09:05.978079",
+    "last_updated": "2027-01-02T05:58:05.337065",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.95"
@@ -448,7 +448,7 @@
     "p_max": 1114,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2027-01-02T00:09:05.976839",
+    "calculation_timestamp": "2027-01-02T05:58:05.336155",
     "data_quality": {
       "hrv_data_points": 0,
       "rhr_data_points": 0,
@@ -785,18 +785,18 @@
   ],
   "planned_workouts": [
     {
-      "id": 173761487,
+      "id": 176921893,
       "date": "2027-01-02",
-      "name": "Long run 8km - HR 137-155",
+      "name": "Long run 4km - HR 127-150",
       "type": "WORKOUT",
       "sport_type": "Run",
-      "planned_tss": 38,
-      "duration_hours": 0.82,
-      "duration_formatted": "49m",
+      "planned_tss": 14,
+      "duration_hours": 0.38,
+      "duration_formatted": "22m54s",
       "workout_summary": null,
       "has_terrain": false,
       "start_time": "10:00",
-      "description": "- 8km 75-85% LTHR\n\nNew Year's Day is a rest day, so come to this fresh. Conversational the whole way, heart rate is the limit, walk the hills if it climbs. Stop at the planned distance even if it feels easy: next week steps up from what you actually ran\nNo runs landed earlier in the week: run only half the distance today\nWater with you, proper meal after\nAchilles or calf stiffness that has not eased after the first ten minutes, or feeling unwell: cut it short and tell the coach\nBased on RUN-LONG."
+      "description": "- 4km 70-82% LTHR\n\nFirst run after three weeks with nothing logged, so the long run is halved and kept easy. Conversational the whole way, heart rate is the limit, walk the hills if it climbs. Stop at the planned distance even if it feels easy: next week steps up from what you actually ran\nWater with you, proper meal after\nAchilles or calf stiffness that has not eased after the first ten minutes, or feeling unwell: cut it short and tell the coach\nBased on RUN-LONG."
     },
     {
       "id": 173761488,
