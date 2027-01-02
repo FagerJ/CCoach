@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2027-01-02T05:58:05.337065",
+    "last_updated": "2027-01-02T12:59:46.822202",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.95"
@@ -415,7 +415,7 @@
           "race_proximity": 84,
           "next_week_load": null,
           "plan_coverage_current_week": 0.6,
-          "plan_coverage_next_week": 0.0
+          "plan_coverage_next_week": 1.8
         },
         "data_quality": "good",
         "stream_agreement": null
@@ -448,7 +448,7 @@
     "p_max": 1114,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2027-01-02T05:58:05.336155",
+    "calculation_timestamp": "2027-01-02T12:59:46.821250",
     "data_quality": {
       "hrv_data_points": 0,
       "rhr_data_points": 0,
@@ -825,15 +825,141 @@
       "has_terrain": false,
       "start_time": "12:00",
       "description": "After the ride. Technique and light to moderate loads, effort six out of ten\n\n- Warm up: band pull-aparts, scap push-ups, bodyweight squats, then two light ramp-up sets\n- Romanian deadlift: three sets of six, hips back, soft knees\n- Single-leg calf raise with the dumbbell: three sets of ten per leg, slow on the way down\n- Band pull-aparts: two sets of fifteen\n\nBased on GYM_PLAN H3."
+    },
+    {
+      "id": 176974047,
+      "date": "2027-01-04",
+      "name": "Easy run 4km - HR 127-150",
+      "type": "WORKOUT",
+      "sport_type": "Run",
+      "planned_tss": 14,
+      "duration_hours": 0.38,
+      "duration_formatted": "22m54s",
+      "workout_summary": null,
+      "has_terrain": false,
+      "start_time": "17:00",
+      "description": "- 4km 70-82% LTHR\n\nRestart week, not the big marathon week in the season plan: nothing has been logged since the time trial in December. The job is to get the runs to happen again\nVery easy, Harry is welcome, heart rate is the limit, stop at the planned distance\nAchilles or calf stiffness that has not eased after the first ten minutes: stop and tell the coach\nBased on RUN-EASY."
+    },
+    {
+      "id": 176974049,
+      "date": "2027-01-04",
+      "name": "Gym H1 - squat technique",
+      "type": "WORKOUT",
+      "sport_type": "WeightTraining",
+      "planned_tss": 10,
+      "duration_hours": 0.33,
+      "duration_formatted": "20m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "start_time": "18:00",
+      "description": "Technique and light to moderate loads, effort six out of ten, nothing grinding\n\n- Warm up: band pull-aparts, scap push-ups, bodyweight squats, then two light ramp-up sets\n- Back squat: four sets of four, two to three minutes between sets. Pick a weight you could lift for eight\n- Standing calf raise with the bar: three sets of eight, pause at the top\n\nCalves sore from the run: skip the calf raises\nShort on time: the run comes first, drop this one\nBased on GYM_PLAN H1."
+    },
+    {
+      "id": 176974053,
+      "date": "2027-01-05",
+      "name": "Run home 5km - HR 127-150",
+      "type": "WORKOUT",
+      "sport_type": "Run",
+      "planned_tss": 18,
+      "duration_hours": 0.48,
+      "duration_formatted": "28m38s",
+      "workout_summary": null,
+      "has_terrain": false,
+      "start_time": "16:30",
+      "description": "- 5km 70-82% LTHR\n\nBus most of the way and run the last stretch home, or the same distance from home if you are not at the office. Heart rate is the limit, walk a hill if needed, stop at the planned distance. Headlamp, reflective gear, traction shoes if it is icy\nMonday missed: this is still the same run, do not add the missed distance\nCalf or Achilles stiffness that has not eased after the first ten minutes: stop and tell the coach\nBased on RUN-EASY."
+    },
+    {
+      "id": 176974055,
+      "date": "2027-01-06",
+      "name": "Endurance ride 60min - 5 surges of 30s",
+      "type": "WORKOUT",
+      "sport_type": "VirtualRide",
+      "planned_tss": 46,
+      "duration_hours": 1.0,
+      "duration_formatted": "1h",
+      "workout_summary": "10m @150W | 10m @184W | 5\u00d74m30s @186W / 30s rec | 10m @184W | 5m @150W",
+      "has_terrain": false,
+      "start_time": "18:00",
+      "description": "- 10m ramp 45-65%\n- 10m 65-70% 85-95rpm\n\nSurges 5x\n- 4m30s 66-70% 85-95rpm\n- 30s 105% 95-100rpm\n\n- 10m 65-70% 85-95rpm\n- 5m ramp 65-45%\n\nSteady riding with short surges in place of the usual tempo ride. The surges are brisk, not sprints: settle straight back to the steady target after each one\nNo ride since November before this one: skip the surges and ride it all steady\nTargets feel high: drop them by five percent, the calendar FTP is from July and MyWhoosh has you lower\nBased on BK-END-01."
+    },
+    {
+      "id": 176974057,
+      "date": "2027-01-06",
+      "name": "Gym H2 - deadlift technique",
+      "type": "WORKOUT",
+      "sport_type": "WeightTraining",
+      "planned_tss": 10,
+      "duration_hours": 0.33,
+      "duration_formatted": "20m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "start_time": "19:15",
+      "description": "After the ride, or earlier in the day if that suits you better. Technique and light to moderate loads, effort six out of ten\n\n- Warm up: band pull-aparts, scap push-ups, bodyweight squats, then two light ramp-up sets\n- Deadlift: four sets of three, two to three minutes between sets, flat back, bar close\n- Bulgarian split squat with the dumbbell: two sets of six per leg\n\nClub loops tomorrow, so stop well short of failure\nShort on time: the ride comes first, drop this one\nBased on GYM_PLAN H2."
+    },
+    {
+      "id": 176974061,
+      "date": "2027-01-07",
+      "name": "NSRC 7 loops - easy, HR under 150",
+      "type": "WORKOUT",
+      "sport_type": "Run",
+      "planned_tss": 28,
+      "duration_hours": 0.67,
+      "duration_formatted": "40m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "start_time": "18:00",
+      "description": "- Club session, loops of about eight hundred and eighty metres\n- Warm up: two loops very easy, everyone together\n- Main part: four loops. The club runs each loop at a controlled hard pace with two minutes of easy walking between loops\n- Your version of the main part: the same four loops, all easy, heart rate under one fifty. You do not follow the others\n- Cool down: one loop very easy\n- Finish: four relaxed strides, smooth and tall, only if the calves feel fine\n\nNo reps for you yet. Capped faster loops come back once a full week of easy running has landed\nBoth earlier runs this week missed: do four loops in total and stop\nCalf or Achilles stiffness that has not eased after the warm up: walk back and tell the coach\nBased on RUN-EASY, in the club session format."
+    },
+    {
+      "id": 176974063,
+      "date": "2027-01-09",
+      "name": "Long run 7km - HR 127-155",
+      "type": "WORKOUT",
+      "sport_type": "Run",
+      "planned_tss": 27,
+      "duration_hours": 0.67,
+      "duration_formatted": "40m5s",
+      "workout_summary": null,
+      "has_terrain": false,
+      "start_time": "10:00",
+      "description": "- 7km 70-85% LTHR\n\nThe long run restarts from here and steps up from what you actually ran. Conversational the whole way, heart rate is the limit, walk the hills if it climbs. Stop at the planned distance even if it feels easy\nNo runs landed earlier in the week: run only half the distance\nWater with you, proper meal after\nAchilles or calf stiffness that has not eased after the first ten minutes, or feeling unwell: cut it short and tell the coach\nBased on RUN-LONG."
+    },
+    {
+      "id": 176974065,
+      "date": "2027-01-10",
+      "name": "Tempo ride 60min - 3x8min + late surges",
+      "type": "WORKOUT",
+      "sport_type": "VirtualRide",
+      "planned_tss": 51,
+      "duration_hours": 1.02,
+      "duration_formatted": "1h1m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "start_time": "10:00",
+      "description_preview": "- 10m ramp 45-70%\nTempo with a late surge 3x\n- 7m30s 78-83%"
+    },
+    {
+      "id": 176974068,
+      "date": "2027-01-10",
+      "name": "Gym H3 - hinge and calves",
+      "type": "WORKOUT",
+      "sport_type": "WeightTraining",
+      "planned_tss": 10,
+      "duration_hours": 0.33,
+      "duration_formatted": "20m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "start_time": "12:00",
+      "description_preview": "After the ride. Technique and light to moderate loads, effort six out of ten\n- Warm up: band pull-aparts, scap push-ups, bodyweight squats, then two light ramp-up sets\n- Romanian deadlift: three sets of six, hips back, soft knees"
     }
   ],
   "workout_summary_stats": {
-    "attempted": 2,
-    "success": 0,
-    "patternA": 0,
+    "attempted": 7,
+    "success": 1,
+    "patternA": 1,
     "patternB": 0,
-    "bail_no_workout_doc": 1,
-    "bail_no_match": 2
+    "bail_no_workout_doc": 5,
+    "bail_no_match": 6
   },
   "weekly_summary": {
     "total_training_hours": 0.0,
